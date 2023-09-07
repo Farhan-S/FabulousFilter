@@ -33,3 +33,7 @@ dependencies {
     testImplementation 'junit:junit:4.12'
     implementation project(':fabulousfilter')
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
