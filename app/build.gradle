@@ -34,6 +34,3 @@ dependencies {
     implementation project(':fabulousfilter')
 }
 
-tasks.named("preBuild") {
-    dependsOn(rootProject.tasks.named("startApi"))
-}
