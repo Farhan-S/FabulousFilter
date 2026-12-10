@@ -65,4 +65,4 @@ freeline_project_description.json
 node_modules
 
 # env files (secrets - never commit)
-.env*
+config.bat
